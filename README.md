@@ -1,13 +1,13 @@
-# Last Refreshed - 27 November, 2026 at 23:34:38
+# Last Refreshed - 28 November, 2026 at 23:34:46
 The Latest Activity was a VirtualRide - 
 
-<b>☀️ Zwift - Group Ride: Eric Min Thanksgiving Day Ride</b> 
+<b>☀️ Zwift - Group Ride: (Rubber-Banded) Ride with James' Friends! (D)</b> 
 
-which happened on 26 November, 2026 at 13:00:00 
+which happened on 28 November, 2026 at 13:29:59 
 
-Which is 0 years, 0 months, 1 days, 10 hours and 34 minutes since the last refresh! 
+Which is 0 years, 0 months, 0 days, 10 hours and 4 minutes since the last refresh! 
 
-You can see it here https://www.strava.com/activities/21131711267 
+You can see it here https://www.strava.com/activities/21154770513 
 
 ## Number of Rides
 How many rides have I done each year?
