@@ -1,13 +1,13 @@
-# Last Refreshed - 09 December, 2026 at 23:35:38
+# Last Refreshed - 10 December, 2026 at 23:34:49
 The Latest Activity was a VirtualRide - 
 
 <b>Zwift - Group Ride: (Rubber-Banded) Ride with James' Friends! (D)</b> 
 
-which happened on 09 December, 2026 at 13:31:04 
+which happened on 10 December, 2026 at 13:30:00 
 
 Which is 0 years, 0 months, 0 days, 10 hours and 4 minutes since the last refresh! 
 
-You can see it here https://www.strava.com/activities/21286235947 
+You can see it here https://www.strava.com/activities/21297787940 
 
 ## Number of Rides
 How many rides have I done each year?
