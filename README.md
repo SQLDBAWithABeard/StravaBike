@@ -1,13 +1,13 @@
-# Last Refreshed - 13 December, 2026 at 23:35:13
+# Last Refreshed - 14 December, 2026 at 23:35:30
 The Latest Activity was a VirtualRide - 
 
-<b>Zwift - Climb Portal: Col de Peyresourde (Avajan) at 100% Elevation in Watopia</b> 
+<b>Zwift - Group Ride: (Rubber-Banded) Ride with James' Friends! (D)</b> 
 
-which happened on 13 December, 2026 at 13:30:00 
+which happened on 14 December, 2026 at 13:30:00 
 
 Which is 0 years, 0 months, 0 days, 10 hours and 5 minutes since the last refresh! 
 
-You can see it here https://www.strava.com/activities/21332923052 
+You can see it here https://www.strava.com/activities/21342696116 
 
 ## Number of Rides
 How many rides have I done each year?
