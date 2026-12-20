@@ -1,13 +1,13 @@
-# Last Refreshed - 19 December, 2026 at 23:34:08
+# Last Refreshed - 20 December, 2026 at 23:35:46
 The Latest Activity was a VirtualRide - 
 
-<b>Zwift - Grand Central Circuit in New York</b> 
+<b>Zwift - Pacer Group Ride with Bernie</b> 
 
-which happened on 19 December, 2026 at 14:22:23 
+which happened on 20 December, 2026 at 14:40:57 
 
-Which is 0 years, 0 months, 0 days, 9 hours and 11 minutes since the last refresh! 
+Which is 0 years, 0 months, 0 days, 8 hours and 54 minutes since the last refresh! 
 
-You can see it here https://www.strava.com/activities/21399492123 
+You can see it here https://www.strava.com/activities/21411055661 
 
 ## Number of Rides
 How many rides have I done each year?
