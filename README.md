@@ -1,13 +1,13 @@
-# Last Refreshed - 24 December, 2026 at 23:34:24
+# Last Refreshed - 25 December, 2026 at 23:34:16
 The Latest Activity was a VirtualRide - 
 
-<b>0 - 75 Zwift - Pacer Group Ride with Miguel</b> 
+<b>75 - 115 Zwift - Group Ride: (Rubber-Banded) Festive 500 Ride with James' Friends! (D)</b> 
 
-which happened on 24 December, 2026 at 11:06:51 
+which happened on 25 December, 2026 at 13:30:00 
 
-Which is 0 years, 0 months, 0 days, 12 hours and 27 minutes since the last refresh! 
+Which is 0 years, 0 months, 0 days, 10 hours and 4 minutes since the last refresh! 
 
-You can see it here https://www.strava.com/activities/21456035173 
+You can see it here https://www.strava.com/activities/21464507293 
 
 ## Number of Rides
 How many rides have I done each year?
