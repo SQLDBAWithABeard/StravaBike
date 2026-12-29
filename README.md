@@ -1,13 +1,13 @@
-# Last Refreshed - 28 December, 2026 at 23:34:50
-The Latest Activity was a Ride - 
+# Last Refreshed - 29 December, 2026 at 23:34:37
+The Latest Activity was a VirtualRide - 
 
-<b>293 - 334 OUTSIDE ☁️ Cycling!!</b> 
+<b>334 - 354 Zwift - Tick Tock in Watopia</b> 
 
-which happened on 28 December, 2026 at 11:46:39 
+which happened on 29 December, 2026 at 13:21:38 
 
-Which is 0 years, 0 months, 0 days, 11 hours and 48 minutes since the last refresh! 
+Which is 0 years, 0 months, 0 days, 10 hours and 12 minutes since the last refresh! 
 
-You can see it here https://www.strava.com/activities/21497747773 
+You can see it here https://www.strava.com/activities/21510039474 
 
 ## Number of Rides
 How many rides have I done each year?
